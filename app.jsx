@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { HashRouter as BrowserRouter, Routes, Route, Link } from "react-router-dom";
 
 const destinations = [
   ["Goa", "goa.jpg"], ["Manali", "manali.jpg"], ["Kerala", "kerala.jpg"],

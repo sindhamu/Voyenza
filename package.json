@@ -1,0 +1,30 @@
+{
+  "name": "voyenza",
+  "version": "1.0.0",
+  "description": "voyenza team repo project",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindhamu/Voyenza.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sindhamu/Voyenza/issues"
+  },
+  "homepage": "https://github.com/sindhamu/Voyenza#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
